@@ -1599,6 +1599,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 480px) {
+  .container {
+    padding: 20px 10px;
+  }
   .benefits-grid {
     grid-template-columns: 1fr;
   }
@@ -1608,6 +1611,17 @@ h1, h2, h3, h4, h5, h6 {
   }
   .steps-flow-grid {
     grid-template-columns: 1fr;
+  }
+  .engine-steps-panel {
+    padding: 15px;
+  }
+  .step-flow-card {
+    min-width: 0;
+  }
+  .step-flow-card p {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: normal;
   }
   .form-row {
     flex-direction: column;

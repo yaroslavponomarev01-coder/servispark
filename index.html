@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сервис Парк — Автосервис в Тольятти | Ремонт ДВС, Сход-Развал, Кондиционеры</title>
+  <meta name="description" content="Профессиональный автосервис Сервис Парк в Тольятти. Качественный ремонт легковых автомобилей, диагностика, развал-схождение, ремонт двигателей и КПП. Опыт мастеров более 20 лет, гарантия на работы.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+  <!-- Background Grain Texture Layer -->
+  <div class="grain-overlay"></div>
+
+  <!-- STAMP/BADGE DYNAMIC FLOAT (Retro sticker) -->
+  <div class="sticker-badge" id="promo-sticker">
+    <div class="sticker-inner">
+      <span>АКЦИЯ!</span>
+      <strong>БЕСПЛАТНО</strong>
+      <span>ЗАМЕНА МАСЛА*</span>
+    </div>
+  </div>
+
+  <!-- TOP HEADER & BRANDBAR -->
+  <header class="header">
+    <div class="header-ticker-container">
+      <div class="header-ticker">
+        <span>075//SYS_ACTIVE //</span>
+        <span>РАБОТАЕМ ДЛЯ ВАС //</span>
+        <span class="highlight-orange">CALIBRATION_STABLE //</span>
+        <span>УЛ. БОРКОВСКАЯ, 99 //</span>
+        <span>20+ ЛЕТ ОПЫТА //</span>
+      </div>
+    </div>
+    <div class="navbar-wrapper">
+      <div class="navbar-left">
+        <a href="#" class="brand-logo">
+          СЕРВИС.ПАРК<span class="asterisk">*</span>
+        </a>
+        <div class="city-tag">ТОЛЬЯТТИ // TLY</div>
+        <div class="status-indicator-box border-box" id="time-status-container">
+          <span class="status-dot green" id="status-dot"></span>
+          <span class="status-text" id="status-text">ОТКРЫТО</span>
+        </div>
+      </div>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">О нас</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#engine-repair" class="nav-link">Капремонт ДВС</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="navbar-right">
+        <a href="tel:+79304658318" class="phone-link border-box">+7 (930) 465-83-18</a>
+        <a href="#booking-card" class="btn btn-primary btn-cta">
+          <span>ЗАПИСЬ ОНЛАЙН</span>
+          <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Information Panel -->
+        <div class="hero-info border-box">
+          <div class="tagline">PROFESSIONAL AUTOMOTIVE HUB</div>
+          <h1 class="hero-title">
+            КАЧЕСТВЕННЫЙ АВТОСЕРВИС В ТОЛЬЯТТИ ПО ЧЕСТНЫМ ЦЕНАМ
+          </h1>
+          <p class="hero-subtitle">
+            Выполняем полный спектр услуг по ремонту и ТО автомобилей всех популярных марок. Прозрачная смета, опытные мастера и честная гарантия.
+          </p>
+          
+          <div class="hero-features-row">
+            <div class="hero-feature-pill">
+              <span class="icon">✦</span>
+              <span>Современные стенды</span>
+            </div>
+            <div class="hero-feature-pill">
+              <span class="icon">✦</span>
+              <span>Мастера с опытом 20+ лет</span>
+            </div>
+            <div class="hero-feature-pill">
+              <span class="icon">✦</span>
+              <span>Гарантия на все работы</span>
+            </div>
+          </div>
+
+          <div class="hero-footer-info">
+            <div class="hero-info-cell">
+              <span class="cell-label">АДРЕС</span>
+              <span class="cell-value">ул. Борковская 99, стр. 1</span>
+            </div>
+            <div class="hero-info-cell">
+              <span class="cell-label">РЕЙТИНГ</span>
+              <span class="cell-value text-red">★ 5.0 (123 ОТЗЫВА)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Form Panel -->
+        <div class="hero-booking-card border-box" id="booking-card">
+          <div class="card-header bg-black text-white">
+            <h2 class="card-title">ОНЛАЙН ЗАПИСЬ</h2>
+            <span class="card-subtitle">ВЫБЕРИТЕ УДОБНОЕ ВРЕМЯ</span>
+          </div>
+          
+          <form class="booking-form" id="main-booking-form">
+            <!-- Name Input -->
+            <div class="form-group">
+              <label for="client-name">ВАШЕ ИМЯ</label>
+              <input type="text" id="client-name" name="name" placeholder="Иван Иванов" required class="form-input">
+            </div>
+
+            <!-- Phone Input -->
+            <div class="form-group">
+              <label for="client-phone">НОМЕР ТЕЛЕФОНА</label>
+              <input type="tel" id="client-phone" name="phone" placeholder="+7 (___) ___-__-__" required class="form-input">
+            </div>
+
+            <!-- Custom Service Search Dropdown -->
+            <div class="form-group dropdown-group">
+              <label for="service-search">ВЫБЕРИТЕ УСЛУГУ</label>
+              <div class="dropdown-wrapper">
+                <input type="text" id="service-search" placeholder="Поиск услуги (например, сход-развал)..." autocomplete="off" class="form-input dropdown-input">
+                <input type="hidden" id="selected-service-id" name="service_id">
+                <button type="button" class="dropdown-toggle-btn" id="dropdown-toggle">
+                  <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 1L6 6L11 1" stroke-linecap="round"></path>
+                  </svg>
+                </button>
+                <div class="custom-dropdown-list" id="services-dropdown-list">
+                  <!-- JS dynamic loading -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Date and Time Picker -->
+            <div class="form-row">
+              <div class="form-group half-width">
+                <label for="booking-date">ДАТА</label>
+                <input type="date" id="booking-date" name="date" required class="form-input">
+              </div>
+              <div class="form-group half-width">
+                <label for="booking-time">ВРЕМЯ</label>
+                <select id="booking-time" name="time" required class="form-input select-input">
+                  <option value="" disabled selected>--:--</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:00">10:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-secondary btn-full submit-btn">
+              <span>ПОДТВЕРДИТЬ ЗАПИСЬ</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+
+          <!-- Form Success / Error Banner -->
+          <div class="form-status-modal hidden" id="form-success-modal">
+            <div class="success-content">
+              <div class="success-icon">✦</div>
+              <h3>ЗАЯВКА ОТПРАВЛЕНА!</h3>
+              <p>Мы свяжемся с вами в течение 10 минут для подтверждения времени записи.</p>
+              <button type="button" class="btn btn-primary" id="close-success-modal">ОТЛИЧНО</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RUNNING TICKER (MARQUEE) -->
+    <section class="marquee-section bg-red text-white">
+      <div class="marquee-wrapper">
+        <div class="marquee-content">
+          <span>РАЗВАЛ-СХОЖДЕНИЕ //</span>
+          <span>ЗАПРАВКА АВТОКОНДИЦИОНЕРОВ //</span>
+          <span>КАПИТАЛЬНЫЙ РЕМОНТ ДВС //</span>
+          <span>БЕСПЛАТНАЯ ЗАМЕНА МАСЛА //</span>
+          <span>КОМПЬЮТЕРНАЯ ДИАГНОСТИКА //</span>
+          <span>ШИНОМОНТАЖ //</span>
+          <span>АРГОННАЯ СВАРКА //</span>
+          <span>РАЗВАЛ-СХОЖДЕНИЕ //</span>
+          <span>ЗАПРАВКА АВТОКОНДИЦИОНЕРОВ //</span>
+          <span>КАПИТАЛЬНЫЙ РЕМОНТ ДВС //</span>
+          <span>БЕСПЛАТНАЯ ЗАМЕНА МАСЛА //</span>
+          <span>КОМПЬЮТЕРНАЯ ДИАГНОСТИКА //</span>
+          <span>ШИНОМОНТАЖ //</span>
+          <span>АРГОННАЯ СВАРКА //</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO SECTION (АКЦИЯ) -->
+    <section class="promo-banner-section container">
+      <div class="promo-banner border-box">
+        <div class="promo-left">
+          <div class="promo-badge">СПЕЦИАЛЬНОЕ ПРЕДЛОЖЕНИЕ</div>
+          <h2 class="promo-heading">БЕСПЛАТНАЯ ЗАМЕНА МАСЛА В ДВИГАТЕЛЕ</h2>
+          <p class="promo-text">
+            Услуга по замене масла предоставляется бесплатно при условии покупки разливного моторного масла <strong>ROLF</strong> и масляного фильтра в нашем автосервисе.
+          </p>
+          <a href="#booking-card" class="btn btn-primary btn-promo-action" id="claim-oil-promo-btn">
+            <span>ЗАПИСАТЬСЯ НА ЗАМЕНУ МАСЛА</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+        <div class="promo-right">
+          <div class="promo-graphic border-box">
+            <span class="graphic-title">ROLF OIL</span>
+            <div class="graphic-indicator">
+              <div class="bar animate-bar" style="width: 100%;"></div>
+            </div>
+            <div class="graphic-footer">
+              <span>0% СТОИМОСТЬ РАБОТЫ</span>
+              <span>100% ОРИГИНАЛ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS GRID (INDEX CARDS STYLE) -->
+    <section class="benefits-section container" id="about">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">ПОЧЕМУ ВЫБИРАЮТ СЕРВИС ПАРК</h2>
+        <div class="section-subtitle-tag">INDEX_01 // METRICS</div>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- Benefit Card 1 -->
+        <div class="benefit-card border-box">
+          <div class="card-meta">INDEX_01 // ОПЫТ</div>
+          <div class="card-value">20+ ЛЕТ</div>
+          <h3 class="card-label">ПРАКТИКА МАСТЕРОВ</h3>
+          <p class="card-desc">Наши специалисты имеют колоссальный опыт работы с легковыми автомобилями всех марок, решая сложнейшие задачи.</p>
+        </div>
+
+        <!-- Benefit Card 2 -->
+        <div class="benefit-card border-box bg-yellow">
+          <div class="card-meta">INDEX_02 // РЕПУТАЦИЯ</div>
+          <div class="card-value">5.0 ★</div>
+          <h3 class="card-label">123 ОТЗЫВА КЛИЕНТОВ</h3>
+          <p class="card-desc">Заслуженное признание автомобилистов Тольятти. Нас рекомендуют друзьям за честность, вежливость и результат.</p>
+        </div>
+
+        <!-- Benefit Card 3 -->
+        <div class="benefit-card border-box">
+          <div class="card-meta">INDEX_03 // СМЕТА</div>
+          <div class="card-value">100%</div>
+          <h3 class="card-label">ПРОЗРАЧНЫЙ РАСЧЕТ</h3>
+          <p class="card-desc">Согласуем окончательную стоимость до начала работ. Никаких скрытых наценок, доплат или несогласованных ремонтов.</p>
+        </div>
+
+        <!-- Benefit Card 4 -->
+        <div class="benefit-card border-box">
+          <div class="card-meta">INDEX_04 // ТЕХНОЛОГИИ</div>
+          <div class="card-value">NEW</div>
+          <h3 class="card-label">СОВРЕМЕННЫЙ СТЕНД</h3>
+          <p class="card-desc">Используем новейшие диагностические сканеры, профессиональные стенды сход-развала и дилерское оборудование.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOUGE / SERVICES SECTION -->
+    <section class="services-section container" id="services">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">НАШИ УСЛУГИ И ЦЕНЫ</h2>
+        <div class="section-subtitle-tag">INDEX_02 // SERVICES</div>
+      </div>
+
+      <!-- Controls & Search -->
+      <div class="services-controls border-box">
+        <div class="search-filter-box">
+          <span class="icon">🔍</span>
+          <input type="text" id="services-search-input" placeholder="Поиск услуг по всем категориям (например, развал, кондиционер)...">
+        </div>
+      </div>
+
+      <!-- Services Accordions -->
+      <div class="services-accordion-container" id="services-accordion-root">
+        <!-- JS dynamic accordion rows and cards loading -->
+      </div>
+    </section>
+
+    <!-- ENGINE REPAIR SPOTLIGHT (interactive timeline/symptom grid) -->
+    <section class="engine-repair-section container" id="engine-repair">
+      <div class="section-title-wrapper">
+        <h2 class="section-title font-title-large">КАПИТАЛЬНЫЙ РЕМОНТ ДВИГАТЕЛЯ</h2>
+        <div class="section-subtitle-tag">INDEX_03 // ENGINE_LAB</div>
+      </div>
+
+      <div class="engine-repair-container border-box">
+        <!-- Symptoms Sub-Panel -->
+        <div class="engine-sidebar">
+          <div class="sidebar-header bg-black text-white">
+            <h3>ПРИЗНАКИ НЕИСПРАВНОСТИ ДВС</h3>
+            <span>КОГДА ПОРА В СЕРВИС:</span>
+          </div>
+          <div class="symptom-list">
+            <div class="symptom-item active" data-symptom="1">
+              <span class="symptom-num">01.</span>
+              <div class="symptom-details">
+                <h4>Стуки и шумы в двигателе</h4>
+                <p class="symptom-explanation hidden-explanation">Свидетельствуют об опасном износе вкладышей, шеек коленвала или поршневой группы.</p>
+              </div>
+            </div>
+            <div class="symptom-item" data-symptom="2">
+              <span class="symptom-num">02.</span>
+              <div class="symptom-details">
+                <h4>Повышенный расход масла</h4>
+                <p class="symptom-explanation hidden-explanation">Расход свыше 0.7–1.0 литра на 1000 км указывает на износ маслосъемных колец или колпачков.</p>
+              </div>
+            </div>
+            <div class="symptom-item" data-symptom="3">
+              <span class="symptom-num">03.</span>
+              <div class="symptom-details">
+                <h4>Сизый или белый дым из трубы</h4>
+                <p class="symptom-explanation hidden-explanation">Густой дым говорит о попадании масла или антифриза в камеры сгорания.</p>
+              </div>
+            </div>
+            <div class="symptom-item" data-symptom="4">
+              <span class="symptom-num">04.</span>
+              <div class="symptom-details">
+                <h4>Падение давления масла</h4>
+                <p class="symptom-explanation hidden-explanation">Критический симптом, приводящий к масляному голоданию и мгновенному заклиниванию мотора.</p>
+              </div>
+            </div>
+            <div class="symptom-item" data-symptom="5">
+              <span class="symptom-num">05.</span>
+              <div class="symptom-details">
+                <h4>Потеря мощности и троение</h4>
+                <p class="symptom-explanation hidden-explanation">Падение компрессии, неравномерная работа цилиндров, высокий расход топлива.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repair Process Panel -->
+        <div class="engine-steps-panel">
+          <div class="steps-header">
+            <h3>ЭТАПЫ КАПИТАЛЬНОГО РЕМОНТА ДВС В СЕРВИС ПАРК</h3>
+            <span class="label-tech">SYS_PROTOCOL // ACTIVE</span>
+          </div>
+
+          <div class="steps-flow-grid">
+            <div class="step-flow-card border-box" data-step="1">
+              <div class="step-num">01</div>
+              <h4>Диагностика</h4>
+              <p>Замер компрессии, эндоскопия цилиндров, проверка давления масла манометром.</p>
+            </div>
+            <div class="step-flow-card border-box" data-step="2">
+              <div class="step-num">02</div>
+              <h4>Разборка & Мойка</h4>
+              <p>Демонтаж двигателя и очистка всех деталей в специальной ультразвуковой ванне.</p>
+            </div>
+            <div class="step-flow-card border-box" data-step="3">
+              <div class="step-num">03</div>
+              <h4>Дефектовка</h4>
+              <p>Микрометрический замер деталей, сравнение с допусками производителя.</p>
+            </div>
+            <div class="step-flow-card border-box" data-step="4">
+              <div class="step-num">04</div>
+              <h4>Восстановление</h4>
+              <p>Ремонт ГБЦ, расточка/хонинговка блока, шлифовка коленчатого вала.</p>
+            </div>
+            <div class="step-flow-card border-box" data-step="5">
+              <div class="step-num">05</div>
+              <h4>Сборка</h4>
+              <p>Установка новых поршней, колец, вкладышей, ГРМ. Сборка с динамометрическим контролем.</p>
+            </div>
+            <div class="step-flow-card border-box" data-step="6">
+              <div class="step-num">06</div>
+              <h4>Обкатка & Тесты</h4>
+              <p>Холодный пуск, регулировка и проверка работы мотора на всех режимах под нагрузкой.</p>
+            </div>
+          </div>
+          <div class="steps-footer">
+            <div class="barcode-graphic">
+              <span>|||||||||||||||||||||||||||||||||||||||||</span>
+              <span>ENGINE_REBUILD_MODULE_TLY</span>
+            </div>
+            <a href="#booking-card" class="btn btn-secondary select-service-helper" data-service-search="Замена ГБЦ">
+              ЗАПИСАТЬСЯ НА ДИАГНОСТИКУ ДВС
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews-section container" id="reviews">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">ОТЗЫВЫ КЛИЕНТОВ</h2>
+        <div class="section-subtitle-tag">INDEX_04 // FEEDBACK</div>
+      </div>
+
+      <div class="reviews-wrapper">
+        <!-- Review Nav Arrows -->
+        <div class="reviews-nav">
+          <button class="nav-arrow-btn border-box" id="review-prev" aria-label="Предыдущий отзыв">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <button class="nav-arrow-btn border-box" id="review-next" aria-label="Следующий отзыв">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="reviews-carousel" id="reviews-carousel-list">
+          <!-- Slide 1 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Дмитрий</strong>
+                <span class="review-date">10 июня</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Быстрое и качественное обслуживание. Очень понравилось, что приняли авто ровно в назначенное время, не пришлось ждать, как на других СТО. На станции есть и шиномонтаж, и заправка кондиционеров. Цены приятные, обманом не занимаются. Благодарен за хорошую работу!
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Екатерина Бормотова</strong>
+                <span class="review-date">11 июля</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Спасибо большое! Быстро и качественно сделали ТО, все детально рассказали, объяснили. В подарок получила омывайку, приятно))) Рекомендую этот сервис всем автоледи Тольятти.
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Илья Ильинский</strong>
+                <span class="review-date">2 июля</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Оперативно сделали ремонт, подход хороший, с пониманием состояния даже старого автомобиля. Лопнула тормозная трубка в неудобном месте — сделали восстановление трубки, а не меняли целиком. Вышло дешевле, по качеству отлично.
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Дмитрий Николаевич</strong>
+                <span class="review-date">20 июня</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Первое впечатление положительное. Мастер заботливо сам загнал машину на подъёмник. Провел тщательную диагностику ходовой части и дал развёрнутый комментарий по деталям. Составили план ремонта. По цене вышло даже дешевле, чем думал.
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Алексей</strong>
+                <span class="review-date">16 июня</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Приехал с проблемой по климатической системе. Мастера быстро установили причину — утечка на клапане ТРВ. Устранили заменой уплотнительных колец, заменили в системе масло и хладагент. Очень доволен результатом, получил полезные рекомендации и презент!
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="review-slide border-box">
+            <div class="review-header">
+              <div class="reviewer-meta">
+                <strong class="reviewer-name">Инна Голенко</strong>
+                <span class="review-date">7 июля</span>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              Комфортный и современный автосервис с вежливым приёмщиком и внимательными мастерами. Есть специальные предложения для нужд клиентов. Удобно добираться и отличная парковка.
+            </p>
+            <div class="review-footer-brand">
+              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP & CONTACTS SECTION -->
+    <section class="contacts-section container" id="contacts">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">КОНТАКТЫ & РЕЖИМ РАБОТЫ</h2>
+        <div class="section-subtitle-tag">INDEX_05 // GPS_LOC</div>
+      </div>
+
+      <div class="contacts-grid">
+        <!-- Details Card -->
+        <div class="contacts-details-panel border-box">
+          <div class="details-header">
+            <h3>СВЯЖИТЕСЬ С НАМИ</h3>
+            <span>ЖДЕМ ВАС В СЕРВИС ПАРК</span>
+          </div>
+          
+          <div class="info-block">
+            <span class="label">ТЕЛЕФОН</span>
+            <a href="tel:+79304658318" class="val-phone">+7 (930) 465-83-18</a>
+          </div>
+
+          <div class="info-block">
+            <span class="label">АДРЕС</span>
+            <address class="val-address">г. Тольятти, улица Борковская 99, стр. 1</address>
+            <p class="val-note">Удобный подъезд и большая бесплатная парковка для всех клиентов.</p>
+          </div>
+
+          <div class="info-block">
+            <span class="label">РЕЖИМ РАБОТЫ</span>
+            <div class="hours-table">
+              <div class="hours-row">
+                <span>Понедельник – Пятница</span>
+                <strong>09:00 – 21:00</strong>
+              </div>
+              <div class="hours-row">
+                <span>Суббота – Воскресенье</span>
+                <strong>10:00 – 18:00</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-block amenities-block">
+            <span class="label">СЕРВИСНЫЕ УДОБСТВА</span>
+            <div class="amenity-tags">
+              <span>✔ Оплата картой / СБП</span>
+              <span>✔ Бесплатный Wi-Fi</span>
+              <span>✔ Туалет</span>
+              <span>✔ Можно с собакой</span>
+              <span>✔ Предварительная запись</span>
+              <span>✔ Подарочные сертификаты</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Styled Map Panel -->
+        <div class="map-panel border-box">
+          <!-- Stylized Brutalist Grayscale Map Embed -->
+          <div class="map-container" id="yandex-map-container">
+            <!-- Emulated styling via iframe. Custom query parameters for clean preview -->
+            <iframe 
+              src="https://yandex.ru/map-widget/v1/?um=constructor%3Af796f60049e5d4cb077d206f658be0a59929a7384ec6be5f31cfa7d8858a74e5&amp;source=constructor" 
+              width="100%" 
+              height="100%" 
+              frameborder="0" 
+              title="Сервис Парк на Борковской 99"
+              class="brutalist-iframe-map"
+              id="map-iframe">
+            </iframe>
+          </div>
+          <div class="map-overlay-footer bg-black text-white">
+            <span>GPS: 53.538561, 49.273618</span>
+            <a href="https://yandex.ru/maps/-/CDT4eD1h" target="_blank" rel="noopener noreferrer" class="map-external-link">ОТКРЫТЬ В НАВИГАТОРЕ ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BRUTALIST FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-column">
+        <h2 class="footer-logo">СЕРВИС.ПАРК<span class="asterisk">*</span></h2>
+        <p class="footer-brand-desc">
+          Профессиональный автосервис легкового транспорта в Тольятти. Качественные запчасти, надежные мастера, честные цены.
+        </p>
+        <div class="footer-barcode">
+          <span class="barcode-symbols">SD_3E3465_010107</span>
+          <span class="barcode-lines">||||| | |||| ||| || |||||| | ||||| |</span>
+        </div>
+      </div>
+
+      <div class="footer-links-column">
+        <h4>НАВИГАЦИЯ</h4>
+        <ul class="footer-links">
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#services">Услуги и цены</a></li>
+          <li><a href="#engine-repair">Ремонт двигателей</a></li>
+          <li><a href="#reviews">Отзывы клиентов</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info-column">
+        <h4>ИНФОРМАЦИЯ</h4>
+        <p>ИП Автосервис Сервис Парк</p>
+        <p>ИНН 632109876543 // ОГРНИП 321632000012345</p>
+        <p class="text-muted">Разработка и дизайн: ANTIGRAVITY UI/UX Studio, 2026.</p>
+        <p class="copyright">© 2026 СЕРВИС ПАРК. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script tags -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

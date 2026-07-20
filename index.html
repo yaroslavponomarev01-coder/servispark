@@ -3,666 +3,751 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Сервис Парк — Автосервис в Тольятти | Ремонт ДВС, Сход-Развал, Кондиционеры</title>
-  <meta name="description" content="Профессиональный автосервис Сервис Парк в Тольятти. Качественный ремонт легковых автомобилей, диагностика, развал-схождение, ремонт двигателей и КПП. Опыт мастеров более 20 лет, гарантия на работы.">
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-  
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="index.css">
+  <title>МЕМО — Премиум-детейлинг в Тольятти | Без предоплат</title>
+  <meta name="description" content="Премиальный детейлинг-центр МЕМО в Тольятти. Бессрочная гарантия на бронепленку. Кузовные работы от маляров с 15-летним опытом Toyota. Без предоплат.">
+  <meta name="keywords" content="детейлинг Тольятти, полировка авто, антихром, бронепленка, химчистка авто, оклейка авто, МЕМО">
+  <meta property="og:title" content="МЕМО — Премиум-детейлинг в Тольятти">
+  <meta property="og:description" content="Бессрочная гарантия на бронепленку. Маляры с 15-летним опытом дилерского уровня. Без предоплат.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔶%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 
-  <!-- Background Grain Texture Layer -->
-  <div class="grain-overlay"></div>
-
-  <!-- STAMP/BADGE DYNAMIC FLOAT (Retro sticker) -->
-  <div class="sticker-badge" id="promo-sticker">
-    <div class="sticker-inner">
-      <span>АКЦИЯ!</span>
-      <strong>БЕСПЛАТНО</strong>
-      <span>ЗАМЕНА МАСЛА*</span>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__text">
+      <span>М</span><span>Е</span><span>М</span><span>О</span>
     </div>
   </div>
 
-  <!-- TOP HEADER & BRANDBAR -->
-  <header class="header">
-    <div class="header-ticker-container">
-      <div class="header-ticker">
-        <span>075//SYS_ACTIVE //</span>
-        <span>РАБОТАЕМ ДЛЯ ВАС //</span>
-        <span class="highlight-orange">CALIBRATION_STABLE //</span>
-        <span>УЛ. БОРКОВСКАЯ, 99 //</span>
-        <span>20+ ЛЕТ ОПЫТА //</span>
-      </div>
-    </div>
-    <div class="navbar-wrapper">
-      <div class="navbar-left">
-        <a href="#" class="brand-logo">
-          СЕРВИС.ПАРК<span class="asterisk">*</span>
+  <!-- Custom Cursor -->
+  <div class="cursor-follower" id="cursor"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">МЕМ<span>О</span></a>
+
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="#about" class="header__nav-link">О нас</a></li>
+          <li><a href="#services" class="header__nav-link">Услуги</a></li>
+          <li><a href="#reviews" class="header__nav-link">Отзывы</a></li>
+          <li><a href="#contact" class="header__nav-link">Контакты</a></li>
+        </ul>
+        <a href="#hero-form" class="header__cta">
+          Записаться
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
         </a>
-        <div class="city-tag">ТОЛЬЯТТИ // TLY</div>
-        <div class="status-indicator-box border-box" id="time-status-container">
-          <span class="status-dot green" id="status-dot"></span>
-          <span class="status-text" id="status-text">ОТКРЫТО</span>
-        </div>
-      </div>
-      
-      <nav class="nav-links">
-        <a href="#about" class="nav-link">О нас</a>
-        <a href="#services" class="nav-link">Услуги</a>
-        <a href="#engine-repair" class="nav-link">Капремонт ДВС</a>
-        <a href="#reviews" class="nav-link">Отзывы</a>
-        <a href="#contacts" class="nav-link">Контакты</a>
       </nav>
 
-      <div class="navbar-right">
-        <a href="tel:+79304658318" class="phone-link border-box">+7 (930) 465-83-18</a>
-        <a href="#booking-card" class="btn btn-primary btn-cta">
-          <span>ЗАПИСЬ ОНЛАЙН</span>
-          <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-            <line x1="7" y1="17" x2="17" y2="7"></line>
-            <polyline points="7 7 17 7 17 17"></polyline>
-          </svg>
-        </a>
-      </div>
+      <button class="header__burger" id="burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </header>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <!-- Hero Information Panel -->
-        <div class="hero-info border-box">
-          <div class="tagline">PROFESSIONAL AUTOMOTIVE HUB</div>
-          <h1 class="hero-title">
-            КАЧЕСТВЕННЫЙ АВТОСЕРВИС В ТОЛЬЯТТИ ПО ЧЕСТНЫМ ЦЕНАМ
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-menu__link">О нас</a>
+    <a href="#services" class="mobile-menu__link">Услуги</a>
+    <a href="#reviews" class="mobile-menu__link">Отзывы</a>
+    <a href="#comfort" class="mobile-menu__link">Комфорт</a>
+    <a href="#contact" class="mobile-menu__link">Контакты</a>
+  </div>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="assets/img/hero.png" alt="Премиум-детейлинг автомобиля в студии МЕМО" loading="eager">
+    </div>
+
+    <div class="hero__content container">
+      <div class="hero__inner">
+        <!-- Left: Text -->
+        <div class="hero__text">
+          <div class="hero__rating reveal">
+            <div class="hero__stars">★★★★★</div>
+            <span class="hero__rating-text"><strong>5.0</strong> — 62 оценки</span>
+          </div>
+
+          <h1 class="hero__title reveal delay-1">
+            ПРЕМИУМ-<br>ДЕТЕЙЛИНГ<br><span class="accent">БЕЗ ПРЕДОПЛАТ</span>
           </h1>
-          <p class="hero-subtitle">
-            Выполняем полный спектр услуг по ремонту и ТО автомобилей всех популярных марок. Прозрачная смета, опытные мастера и честная гарантия.
-          </p>
-          
-          <div class="hero-features-row">
-            <div class="hero-feature-pill">
-              <span class="icon">✦</span>
-              <span>Современные стенды</span>
-            </div>
-            <div class="hero-feature-pill">
-              <span class="icon">✦</span>
-              <span>Мастера с опытом 20+ лет</span>
-            </div>
-            <div class="hero-feature-pill">
-              <span class="icon">✦</span>
-              <span>Гарантия на все работы</span>
-            </div>
-          </div>
 
-          <div class="hero-footer-info">
-            <div class="hero-info-cell">
-              <span class="cell-label">АДРЕС</span>
-              <span class="cell-value">ул. Борковская 99, стр. 1</span>
-            </div>
-            <div class="hero-info-cell">
-              <span class="cell-label">РЕЙТИНГ</span>
-              <span class="cell-value text-red">★ 5.0 (123 ОТЗЫВА)</span>
-            </div>
+          <p class="hero__subtitle reveal delay-2">
+            Бессрочная гарантия на бронепленку. Маляры с 15-летним опытом дилерского уровня Toyota. Тольятти, Транспортная 16.
+          </p>
+
+          <div class="hero__tags reveal delay-3">
+            <span class="hero__tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/></svg>
+              Бессрочная гарантия
+            </span>
+            <span class="hero__tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Без предоплат
+            </span>
+            <span class="hero__tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              15+ лет опыта
+            </span>
           </div>
         </div>
 
-        <!-- Booking Form Panel -->
-        <div class="hero-booking-card border-box" id="booking-card">
-          <div class="card-header bg-black text-white">
-            <h2 class="card-title">ОНЛАЙН ЗАПИСЬ</h2>
-            <span class="card-subtitle">ВЫБЕРИТЕ УДОБНОЕ ВРЕМЯ</span>
-          </div>
-          
-          <form class="booking-form" id="main-booking-form">
-            <!-- Name Input -->
+        <!-- Right: Form -->
+        <div class="hero__form-wrapper reveal delay-2" id="hero-form">
+          <h2 class="hero__form-title">Запись на сервис</h2>
+          <p class="hero__form-desc">Оставьте заявку — перезвоним за 5 минут</p>
+          <form id="bookingForm" novalidate>
             <div class="form-group">
-              <label for="client-name">ВАШЕ ИМЯ</label>
-              <input type="text" id="client-name" name="name" placeholder="Иван Иванов" required class="form-input">
+              <label for="service-select">Выберите услугу</label>
+              <select id="service-select" name="service" required>
+                <option value="" disabled selected>Что вас интересует?</option>
+                <option value="detailing-wash">Детейлинг-мойка — от 2 500 ₽</option>
+                <option value="dry-cleaning">Химчистка автомобиля — 13 000 ₽</option>
+                <option value="undercarriage">Химчистка подвески и днища — 12 000 ₽</option>
+                <option value="anti-chrome">Антихром — от 60 000 ₽</option>
+                <option value="polish">Полировка автомобиля — от 30 000 ₽</option>
+                <option value="paint">Окраска автомобиля — от 15 000 ₽</option>
+                <option value="ppf">Оклейка бронеплёнкой — от 40 000 ₽</option>
+              </select>
             </div>
-
-            <!-- Phone Input -->
             <div class="form-group">
-              <label for="client-phone">НОМЕР ТЕЛЕФОНА</label>
-              <input type="tel" id="client-phone" name="phone" placeholder="+7 (___) ___-__-__" required class="form-input">
+              <label for="client-name">Ваше имя</label>
+              <input type="text" id="client-name" name="name" placeholder="Как к вам обращаться?" required>
             </div>
-
-            <!-- Custom Service Search Dropdown -->
-            <div class="form-group dropdown-group">
-              <label for="service-search">ВЫБЕРИТЕ УСЛУГУ</label>
-              <div class="dropdown-wrapper">
-                <input type="text" id="service-search" placeholder="Поиск услуги (например, сход-развал)..." autocomplete="off" class="form-input dropdown-input">
-                <input type="hidden" id="selected-service-id" name="service_id">
-                <button type="button" class="dropdown-toggle-btn" id="dropdown-toggle">
-                  <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M1 1L6 6L11 1" stroke-linecap="round"></path>
-                  </svg>
-                </button>
-                <div class="custom-dropdown-list" id="services-dropdown-list">
-                  <!-- JS dynamic loading -->
-                </div>
-              </div>
-            </div>
-
-            <!-- Date and Time Picker -->
             <div class="form-row">
-              <div class="form-group half-width">
-                <label for="booking-date">ДАТА</label>
-                <input type="date" id="booking-date" name="date" required class="form-input">
+              <div class="form-group">
+                <label for="client-phone">Телефон</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
               </div>
-              <div class="form-group half-width">
-                <label for="booking-time">ВРЕМЯ</label>
-                <select id="booking-time" name="time" required class="form-input select-input">
-                  <option value="" disabled selected>--:--</option>
-                  <option value="09:00">09:00</option>
-                  <option value="10:00">10:00</option>
-                  <option value="11:00">11:00</option>
-                  <option value="12:00">12:00</option>
-                  <option value="13:00">13:00</option>
-                  <option value="14:00">14:00</option>
-                  <option value="15:00">15:00</option>
-                  <option value="16:00">16:00</option>
-                  <option value="17:00">17:00</option>
-                  <option value="18:00">18:00</option>
-                  <option value="19:00">19:00</option>
-                  <option value="20:00">20:00</option>
-                </select>
+              <div class="form-group">
+                <label for="client-car">Марка авто</label>
+                <input type="text" id="client-car" name="car" placeholder="BMW X5, Toyota...">
               </div>
             </div>
-
-            <button type="submit" class="btn btn-secondary btn-full submit-btn">
-              <span>ПОДТВЕРДИТЬ ЗАПИСЬ</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
+            <button type="submit" class="form-submit" id="submitBtn">
+              Записаться
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
             </button>
+            <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
           </form>
-
-          <!-- Form Success / Error Banner -->
-          <div class="form-status-modal hidden" id="form-success-modal">
-            <div class="success-content">
-              <div class="success-icon">✦</div>
-              <h3>ЗАЯВКА ОТПРАВЛЕНА!</h3>
-              <p>Мы свяжемся с вами в течение 10 минут для подтверждения времени записи.</p>
-              <button type="button" class="btn btn-primary" id="close-success-modal">ОТЛИЧНО</button>
-            </div>
-          </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- RUNNING TICKER (MARQUEE) -->
-    <section class="marquee-section bg-red text-white">
-      <div class="marquee-wrapper">
-        <div class="marquee-content">
-          <span>РАЗВАЛ-СХОЖДЕНИЕ //</span>
-          <span>ЗАПРАВКА АВТОКОНДИЦИОНЕРОВ //</span>
-          <span>КАПИТАЛЬНЫЙ РЕМОНТ ДВС //</span>
-          <span>БЕСПЛАТНАЯ ЗАМЕНА МАСЛА //</span>
-          <span>КОМПЬЮТЕРНАЯ ДИАГНОСТИКА //</span>
-          <span>ШИНОМОНТАЖ //</span>
-          <span>АРГОННАЯ СВАРКА //</span>
-          <span>РАЗВАЛ-СХОЖДЕНИЕ //</span>
-          <span>ЗАПРАВКА АВТОКОНДИЦИОНЕРОВ //</span>
-          <span>КАПИТАЛЬНЫЙ РЕМОНТ ДВС //</span>
-          <span>БЕСПЛАТНАЯ ЗАМЕНА МАСЛА //</span>
-          <span>КОМПЬЮТЕРНАЯ ДИАГНОСТИКА //</span>
-          <span>ШИНОМОНТАЖ //</span>
-          <span>АРГОННАЯ СВАРКА //</span>
-        </div>
-      </div>
-    </section>
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span class="marquee__item">Детейлинг-мойка</span>
+      <span class="marquee__item">Химчистка</span>
+      <span class="marquee__item">Антихром</span>
+      <span class="marquee__item">Полировка</span>
+      <span class="marquee__item">Бронеплёнка</span>
+      <span class="marquee__item">Окраска</span>
+      <span class="marquee__item">Без предоплат</span>
+      <span class="marquee__item">Бессрочная гарантия</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee__item">Детейлинг-мойка</span>
+      <span class="marquee__item">Химчистка</span>
+      <span class="marquee__item">Антихром</span>
+      <span class="marquee__item">Полировка</span>
+      <span class="marquee__item">Бронеплёнка</span>
+      <span class="marquee__item">Окраска</span>
+      <span class="marquee__item">Без предоплат</span>
+      <span class="marquee__item">Бессрочная гарантия</span>
+    </div>
+  </div>
 
-    <!-- PROMO SECTION (АКЦИЯ) -->
-    <section class="promo-banner-section container">
-      <div class="promo-banner border-box">
-        <div class="promo-left">
-          <div class="promo-badge">СПЕЦИАЛЬНОЕ ПРЕДЛОЖЕНИЕ</div>
-          <h2 class="promo-heading">БЕСПЛАТНАЯ ЗАМЕНА МАСЛА В ДВИГАТЕЛЕ</h2>
-          <p class="promo-text">
-            Услуга по замене масла предоставляется бесплатно при условии покупки разливного моторного масла <strong>ROLF</strong> и масляного фильтра в нашем автосервисе.
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <!-- Left: Text -->
+        <div>
+          <span class="section-label reveal">О нас</span>
+          <h2 class="section-title about__title reveal delay-1">
+            НЕ ПРОСТО<br>МОЙКА.<br>ЭТО ПРО <span style="color: var(--accent)">ЛЮБОВЬ</span><br>К АВТОМОБИЛЮ.
+          </h2>
+          <p class="about__text reveal delay-2">
+            <strong>МЕМО</strong> — это премиальный детейлинг-центр в Тольятти, где к каждому автомобилю относятся как к произведению искусства. Наша команда маляров с <strong>15-летним опытом работы в дилерском центре Toyota</strong> гарантирует дилерские стандарты качества. Мы работаем <strong>без предоплат</strong> — вы платите только за результат, который превзойдёт ожидания.
           </p>
-          <a href="#booking-card" class="btn btn-primary btn-promo-action" id="claim-oil-promo-btn">
-            <span>ЗАПИСАТЬСЯ НА ЗАМЕНУ МАСЛА</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-              <line x1="7" y1="17" x2="17" y2="7"></line>
-              <polyline points="7 7 17 7 17 17"></polyline>
-            </svg>
-          </a>
-        </div>
-        <div class="promo-right">
-          <div class="promo-graphic border-box">
-            <span class="graphic-title">ROLF OIL</span>
-            <div class="graphic-indicator">
-              <div class="bar animate-bar" style="width: 100%;"></div>
+
+          <div class="about__stats reveal delay-3">
+            <div class="about__stat">
+              <div class="about__stat-number">15+</div>
+              <div class="about__stat-label">Лет опыта</div>
             </div>
-            <div class="graphic-footer">
-              <span>0% СТОИМОСТЬ РАБОТЫ</span>
-              <span>100% ОРИГИНАЛ</span>
+            <div class="about__stat">
+              <div class="about__stat-number">5.0</div>
+              <div class="about__stat-label">Рейтинг</div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BENEFITS GRID (INDEX CARDS STYLE) -->
-    <section class="benefits-section container" id="about">
-      <div class="section-title-wrapper">
-        <h2 class="section-title">ПОЧЕМУ ВЫБИРАЮТ СЕРВИС ПАРК</h2>
-        <div class="section-subtitle-tag">INDEX_01 // METRICS</div>
-      </div>
-
-      <div class="benefits-grid">
-        <!-- Benefit Card 1 -->
-        <div class="benefit-card border-box">
-          <div class="card-meta">INDEX_01 // ОПЫТ</div>
-          <div class="card-value">20+ ЛЕТ</div>
-          <h3 class="card-label">ПРАКТИКА МАСТЕРОВ</h3>
-          <p class="card-desc">Наши специалисты имеют колоссальный опыт работы с легковыми автомобилями всех марок, решая сложнейшие задачи.</p>
-        </div>
-
-        <!-- Benefit Card 2 -->
-        <div class="benefit-card border-box bg-yellow">
-          <div class="card-meta">INDEX_02 // РЕПУТАЦИЯ</div>
-          <div class="card-value">5.0 ★</div>
-          <h3 class="card-label">123 ОТЗЫВА КЛИЕНТОВ</h3>
-          <p class="card-desc">Заслуженное признание автомобилистов Тольятти. Нас рекомендуют друзьям за честность, вежливость и результат.</p>
-        </div>
-
-        <!-- Benefit Card 3 -->
-        <div class="benefit-card border-box">
-          <div class="card-meta">INDEX_03 // СМЕТА</div>
-          <div class="card-value">100%</div>
-          <h3 class="card-label">ПРОЗРАЧНЫЙ РАСЧЕТ</h3>
-          <p class="card-desc">Согласуем окончательную стоимость до начала работ. Никаких скрытых наценок, доплат или несогласованных ремонтов.</p>
-        </div>
-
-        <!-- Benefit Card 4 -->
-        <div class="benefit-card border-box">
-          <div class="card-meta">INDEX_04 // ТЕХНОЛОГИИ</div>
-          <div class="card-value">NEW</div>
-          <h3 class="card-label">СОВРЕМЕННЫЙ СТЕНД</h3>
-          <p class="card-desc">Используем новейшие диагностические сканеры, профессиональные стенды сход-развала и дилерское оборудование.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CATALOUGE / SERVICES SECTION -->
-    <section class="services-section container" id="services">
-      <div class="section-title-wrapper">
-        <h2 class="section-title">НАШИ УСЛУГИ И ЦЕНЫ</h2>
-        <div class="section-subtitle-tag">INDEX_02 // SERVICES</div>
-      </div>
-
-      <!-- Controls & Search -->
-      <div class="services-controls border-box">
-        <div class="search-filter-box">
-          <span class="icon">🔍</span>
-          <input type="text" id="services-search-input" placeholder="Поиск услуг по всем категориям (например, развал, кондиционер)...">
-        </div>
-      </div>
-
-      <!-- Services Accordions -->
-      <div class="services-accordion-container" id="services-accordion-root">
-        <!-- JS dynamic accordion rows and cards loading -->
-      </div>
-    </section>
-
-    <!-- ENGINE REPAIR SPOTLIGHT (interactive timeline/symptom grid) -->
-    <section class="engine-repair-section container" id="engine-repair">
-      <div class="section-title-wrapper">
-        <h2 class="section-title font-title-large">КАПИТАЛЬНЫЙ РЕМОНТ ДВИГАТЕЛЯ</h2>
-        <div class="section-subtitle-tag">INDEX_03 // ENGINE_LAB</div>
-      </div>
-
-      <div class="engine-repair-container border-box">
-        <!-- Symptoms Sub-Panel -->
-        <div class="engine-sidebar">
-          <div class="sidebar-header bg-black text-white">
-            <h3>ПРИЗНАКИ НЕИСПРАВНОСТИ ДВС</h3>
-            <span>КОГДА ПОРА В СЕРВИС:</span>
-          </div>
-          <div class="symptom-list">
-            <div class="symptom-item active" data-symptom="1">
-              <span class="symptom-num">01.</span>
-              <div class="symptom-details">
-                <h4>Стуки и шумы в двигателе</h4>
-                <p class="symptom-explanation hidden-explanation">Свидетельствуют об опасном износе вкладышей, шеек коленвала или поршневой группы.</p>
-              </div>
-            </div>
-            <div class="symptom-item" data-symptom="2">
-              <span class="symptom-num">02.</span>
-              <div class="symptom-details">
-                <h4>Повышенный расход масла</h4>
-                <p class="symptom-explanation hidden-explanation">Расход свыше 0.7–1.0 литра на 1000 км указывает на износ маслосъемных колец или колпачков.</p>
-              </div>
-            </div>
-            <div class="symptom-item" data-symptom="3">
-              <span class="symptom-num">03.</span>
-              <div class="symptom-details">
-                <h4>Сизый или белый дым из трубы</h4>
-                <p class="symptom-explanation hidden-explanation">Густой дым говорит о попадании масла или антифриза в камеры сгорания.</p>
-              </div>
-            </div>
-            <div class="symptom-item" data-symptom="4">
-              <span class="symptom-num">04.</span>
-              <div class="symptom-details">
-                <h4>Падение давления масла</h4>
-                <p class="symptom-explanation hidden-explanation">Критический симптом, приводящий к масляному голоданию и мгновенному заклиниванию мотора.</p>
-              </div>
-            </div>
-            <div class="symptom-item" data-symptom="5">
-              <span class="symptom-num">05.</span>
-              <div class="symptom-details">
-                <h4>Потеря мощности и троение</h4>
-                <p class="symptom-explanation hidden-explanation">Падение компрессии, неравномерная работа цилиндров, высокий расход топлива.</p>
-              </div>
+            <div class="about__stat">
+              <div class="about__stat-number">62+</div>
+              <div class="about__stat-label">Отзывов</div>
             </div>
           </div>
         </div>
 
-        <!-- Repair Process Panel -->
-        <div class="engine-steps-panel">
-          <div class="steps-header">
-            <h3>ЭТАПЫ КАПИТАЛЬНОГО РЕМОНТА ДВС В СЕРВИС ПАРК</h3>
-            <span class="label-tech">SYS_PROTOCOL // ACTIVE</span>
+        <!-- Right: USP Cards -->
+        <div class="about__cards">
+          <div class="about__card reveal delay-1">
+            <div class="about__card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <div class="about__card-number">01</div>
+            <h3 class="about__card-title">Без предоплат</h3>
+            <p class="about__card-desc">Полировка, оклейка и антихром без авансов. Платите по факту выполненной работы.</p>
           </div>
-
-          <div class="steps-flow-grid">
-            <div class="step-flow-card border-box" data-step="1">
-              <div class="step-num">01</div>
-              <h4>Диагностика</h4>
-              <p>Замер компрессии, эндоскопия цилиндров, проверка давления масла манометром.</p>
+          <div class="about__card reveal delay-2">
+            <div class="about__card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <div class="step-flow-card border-box" data-step="2">
-              <div class="step-num">02</div>
-              <h4>Разборка & Мойка</h4>
-              <p>Демонтаж двигателя и очистка всех деталей в специальной ультразвуковой ванне.</p>
-            </div>
-            <div class="step-flow-card border-box" data-step="3">
-              <div class="step-num">03</div>
-              <h4>Дефектовка</h4>
-              <p>Микрометрический замер деталей, сравнение с допусками производителя.</p>
-            </div>
-            <div class="step-flow-card border-box" data-step="4">
-              <div class="step-num">04</div>
-              <h4>Восстановление</h4>
-              <p>Ремонт ГБЦ, расточка/хонинговка блока, шлифовка коленчатого вала.</p>
-            </div>
-            <div class="step-flow-card border-box" data-step="5">
-              <div class="step-num">05</div>
-              <h4>Сборка</h4>
-              <p>Установка новых поршней, колец, вкладышей, ГРМ. Сборка с динамометрическим контролем.</p>
-            </div>
-            <div class="step-flow-card border-box" data-step="6">
-              <div class="step-num">06</div>
-              <h4>Обкатка & Тесты</h4>
-              <p>Холодный пуск, регулировка и проверка работы мотора на всех режимах под нагрузкой.</p>
-            </div>
+            <div class="about__card-number">02</div>
+            <h3 class="about__card-title">Бессрочная гарантия</h3>
+            <p class="about__card-desc">На оклейку кузовных элементов полиуретановой бронеплёнкой — гарантия без срока.</p>
           </div>
-          <div class="steps-footer">
-            <div class="barcode-graphic">
-              <span>|||||||||||||||||||||||||||||||||||||||||</span>
-              <span>ENGINE_REBUILD_MODULE_TLY</span>
+          <div class="about__card reveal delay-3">
+            <div class="about__card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
             </div>
-            <a href="#booking-card" class="btn btn-secondary select-service-helper" data-service-search="Замена ГБЦ">
-              ЗАПИСАТЬСЯ НА ДИАГНОСТИКУ ДВС
-            </a>
+            <div class="about__card-number">03</div>
+            <h3 class="about__card-title">Дилерское качество</h3>
+            <p class="about__card-desc">Малярные работы под ключ с подбором колера от маляров Toyota с 15+ лет опыта.</p>
+          </div>
+          <div class="about__card reveal delay-4">
+            <div class="about__card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div class="about__card-number">04</div>
+            <h3 class="about__card-title">Абсолютный комфорт</h3>
+            <p class="about__card-desc">Премиальная зона ожидания: кальян, X-BOX, Wi-Fi. Запись на удобное время.</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- REVIEWS SECTION -->
-    <section class="reviews-section container" id="reviews">
-      <div class="section-title-wrapper">
-        <h2 class="section-title">ОТЗЫВЫ КЛИЕНТОВ</h2>
-        <div class="section-subtitle-tag">INDEX_04 // FEEDBACK</div>
-      </div>
-
-      <div class="reviews-wrapper">
-        <!-- Review Nav Arrows -->
-        <div class="reviews-nav">
-          <button class="nav-arrow-btn border-box" id="review-prev" aria-label="Предыдущий отзыв">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              <polyline points="12 19 5 12 12 5"></polyline>
-            </svg>
-          </button>
-          <button class="nav-arrow-btn border-box" id="review-next" aria-label="Следующий отзыв">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </button>
+  <!-- ============================================
+       SERVICES SECTION
+       ============================================ -->
+  <section class="services" id="services">
+    <div class="container">
+      <!-- Header -->
+      <div class="services__header">
+        <div>
+          <span class="section-label reveal" style="color: var(--gray-400)">Услуги</span>
+          <h2 class="section-title services__title reveal delay-1">ТОТАЛЬНАЯ<br>ЧИСТОТА.</h2>
         </div>
-
-        <div class="reviews-carousel" id="reviews-carousel-list">
-          <!-- Slide 1 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Дмитрий</strong>
-                <span class="review-date">10 июня</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Быстрое и качественное обслуживание. Очень понравилось, что приняли авто ровно в назначенное время, не пришлось ждать, как на других СТО. На станции есть и шиномонтаж, и заправка кондиционеров. Цены приятные, обманом не занимаются. Благодарен за хорошую работу!
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-
-          <!-- Slide 2 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Екатерина Бормотова</strong>
-                <span class="review-date">11 июля</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Спасибо большое! Быстро и качественно сделали ТО, все детально рассказали, объяснили. В подарок получила омывайку, приятно))) Рекомендую этот сервис всем автоледи Тольятти.
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-
-          <!-- Slide 3 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Илья Ильинский</strong>
-                <span class="review-date">2 июля</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Оперативно сделали ремонт, подход хороший, с пониманием состояния даже старого автомобиля. Лопнула тормозная трубка в неудобном месте — сделали восстановление трубки, а не меняли целиком. Вышло дешевле, по качеству отлично.
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-
-          <!-- Slide 4 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Дмитрий Николаевич</strong>
-                <span class="review-date">20 июня</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Первое впечатление положительное. Мастер заботливо сам загнал машину на подъёмник. Провел тщательную диагностику ходовой части и дал развёрнутый комментарий по деталям. Составили план ремонта. По цене вышло даже дешевле, чем думал.
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-
-          <!-- Slide 5 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Алексей</strong>
-                <span class="review-date">16 июня</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Приехал с проблемой по климатической системе. Мастера быстро установили причину — утечка на клапане ТРВ. Устранили заменой уплотнительных колец, заменили в системе масло и хладагент. Очень доволен результатом, получил полезные рекомендации и презент!
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-
-          <!-- Slide 6 -->
-          <div class="review-slide border-box">
-            <div class="review-header">
-              <div class="reviewer-meta">
-                <strong class="reviewer-name">Инна Голенко</strong>
-                <span class="review-date">7 июля</span>
-              </div>
-              <div class="rating-stars">★★★★★</div>
-            </div>
-            <p class="review-text">
-              Комфортный и современный автосервис с вежливым приёмщиком и внимательными мастерами. Есть специальные предложения для нужд клиентов. Удобно добираться и отличная парковка.
-            </p>
-            <div class="review-footer-brand">
-              <span>СЕРВИС ПАРК // РЕКОМЕНДУЕТ</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- MAP & CONTACTS SECTION -->
-    <section class="contacts-section container" id="contacts">
-      <div class="section-title-wrapper">
-        <h2 class="section-title">КОНТАКТЫ & РЕЖИМ РАБОТЫ</h2>
-        <div class="section-subtitle-tag">INDEX_05 // GPS_LOC</div>
-      </div>
-
-      <div class="contacts-grid">
-        <!-- Details Card -->
-        <div class="contacts-details-panel border-box">
-          <div class="details-header">
-            <h3>СВЯЖИТЕСЬ С НАМИ</h3>
-            <span>ЖДЕМ ВАС В СЕРВИС ПАРК</span>
-          </div>
-          
-          <div class="info-block">
-            <span class="label">ТЕЛЕФОН</span>
-            <a href="tel:+79304658318" class="val-phone">+7 (930) 465-83-18</a>
-          </div>
-
-          <div class="info-block">
-            <span class="label">АДРЕС</span>
-            <address class="val-address">г. Тольятти, улица Борковская 99, стр. 1</address>
-            <p class="val-note">Удобный подъезд и большая бесплатная парковка для всех клиентов.</p>
-          </div>
-
-          <div class="info-block">
-            <span class="label">РЕЖИМ РАБОТЫ</span>
-            <div class="hours-table">
-              <div class="hours-row">
-                <span>Понедельник – Пятница</span>
-                <strong>09:00 – 21:00</strong>
-              </div>
-              <div class="hours-row">
-                <span>Суббота – Воскресенье</span>
-                <strong>10:00 – 18:00</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="info-block amenities-block">
-            <span class="label">СЕРВИСНЫЕ УДОБСТВА</span>
-            <div class="amenity-tags">
-              <span>✔ Оплата картой / СБП</span>
-              <span>✔ Бесплатный Wi-Fi</span>
-              <span>✔ Туалет</span>
-              <span>✔ Можно с собакой</span>
-              <span>✔ Предварительная запись</span>
-              <span>✔ Подарочные сертификаты</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Styled Map Panel -->
-        <div class="map-panel border-box">
-          <!-- Stylized Brutalist Grayscale Map Embed -->
-          <div class="map-container" id="yandex-map-container">
-            <!-- Emulated styling via iframe. Custom query parameters for clean preview -->
-            <iframe 
-              src="https://yandex.ru/map-widget/v1/?um=constructor%3Af796f60049e5d4cb077d206f658be0a59929a7384ec6be5f31cfa7d8858a74e5&amp;source=constructor" 
-              width="100%" 
-              height="100%" 
-              frameborder="0" 
-              title="Сервис Парк на Борковской 99"
-              class="brutalist-iframe-map"
-              id="map-iframe">
-            </iframe>
-          </div>
-          <div class="map-overlay-footer bg-black text-white">
-            <span>GPS: 53.538561, 49.273618</span>
-            <a href="https://yandex.ru/maps/-/CDT4eD1h" target="_blank" rel="noopener noreferrer" class="map-external-link">ОТКРЫТЬ В НАВИГАТОРЕ ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- BRUTALIST FOOTER -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand-column">
-        <h2 class="footer-logo">СЕРВИС.ПАРК<span class="asterisk">*</span></h2>
-        <p class="footer-brand-desc">
-          Профессиональный автосервис легкового транспорта в Тольятти. Качественные запчасти, надежные мастера, честные цены.
+        <p class="services__desc reveal delay-2">
+          Индивидуальные программы детейлинг-мойки, профессиональная химчистка со снятием сидений, антибактериальная обработка и полная сушка салона.
         </p>
-        <div class="footer-barcode">
-          <span class="barcode-symbols">SD_3E3465_010107</span>
-          <span class="barcode-lines">||||| | |||| ||| || |||||| | ||||| |</span>
+      </div>
+
+      <!-- Wash & Cleaning Cards -->
+      <h3 class="services__subtitle reveal"><span class="accent">01.</span> Мойка и химчистка</h3>
+      <div class="services__grid">
+        <div class="service-card reveal delay-1">
+          <div class="service-card__number">Serv_01</div>
+          <h4 class="service-card__title">Детейлинг-мойка</h4>
+          <p class="service-card__desc">Профессиональная мойка с индивидуальными программами. Не имеет аналогов по соотношению цена-качество в Тольятти.</p>
+          <div class="service-card__price">2 500 ₽</div>
+          <div class="service-card__price-label">Стартовая цена</div>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-card__number">Serv_02</div>
+          <h4 class="service-card__title">Химчистка автомобиля</h4>
+          <p class="service-card__desc">Комплексная чистка интерьера со снятием сидений. Антибактериальная обработка. Отдаём просушенный автомобиль.</p>
+          <div class="service-card__price">13 000 ₽</div>
+          <div class="service-card__price-label">Комплексная</div>
+        </div>
+        <div class="service-card reveal delay-3">
+          <div class="service-card__number">Serv_03</div>
+          <h4 class="service-card__title">Химчистка подвески</h4>
+          <p class="service-card__desc">Профессиональная чистка тыльных поверхностей, ниш, узлов подвески. Обслуживание и консервация.</p>
+          <div class="service-card__price">12 000 ₽</div>
+          <div class="service-card__price-label">Комплексная</div>
         </div>
       </div>
 
-      <div class="footer-links-column">
-        <h4>НАВИГАЦИЯ</h4>
-        <ul class="footer-links">
-          <li><a href="#about">О нас</a></li>
-          <li><a href="#services">Услуги и цены</a></li>
-          <li><a href="#engine-repair">Ремонт двигателей</a></li>
-          <li><a href="#reviews">Отзывы клиентов</a></li>
-          <li><a href="#contacts">Контакты</a></li>
-        </ul>
+      <!-- Body Work Cards -->
+      <h3 class="services__subtitle reveal"><span class="accent">02.</span> Кузов, броня, блеск</h3>
+      <div class="services__grid">
+        <div class="service-card reveal delay-1">
+          <div class="service-card__number">Serv_04</div>
+          <h4 class="service-card__title">Антихром</h4>
+          <p class="service-card__desc">Удаление хрома плёнкой или через травление с покраской. Полная детализация расчёта, без предоплат, с гарантией.</p>
+          <div class="service-card__price">60 000 ₽</div>
+          <div class="service-card__price-label">От стоимости</div>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-card__number">Serv_05</div>
+          <h4 class="service-card__title">Полировка</h4>
+          <p class="service-card__desc">Восстановление ЛКП с последующей защитой антигравийной плёнкой или керамикой. Минимальные сроки.</p>
+          <div class="service-card__price">30 000 ₽</div>
+          <div class="service-card__price-label">От стоимости</div>
+        </div>
+        <div class="service-card reveal delay-3">
+          <div class="service-card__number">Serv_06</div>
+          <h4 class="service-card__title">Окраска автомобиля</h4>
+          <p class="service-card__desc">Профессиональная окраска, включая восстановление после ДТП. Подбор колера, работа по технологии лучшими материалами.</p>
+          <div class="service-card__price">15 000 ₽</div>
+          <div class="service-card__price-label">От элемента</div>
+        </div>
       </div>
 
-      <div class="footer-info-column">
-        <h4>ИНФОРМАЦИЯ</h4>
-        <p>ИП Автосервис Сервис Парк</p>
-        <p>ИНН 632109876543 // ОГРНИП 321632000012345</p>
-        <p class="text-muted">Разработка и дизайн: ANTIGRAVITY UI/UX Studio, 2026.</p>
-        <p class="copyright">© 2026 СЕРВИС ПАРК. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p>
+      <!-- PPF Card (Full Width) -->
+      <h3 class="services__subtitle reveal"><span class="accent">03.</span> Бронирование</h3>
+      <div class="services__grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="service-card service-card--promo reveal delay-1">
+          <div class="service-card__number">Serv_07</div>
+          <h4 class="service-card__title">Оклейка бронеплёнкой</h4>
+          <p class="service-card__desc">Установка защитной полиуретановой плёнки на кузовные элементы. Работа с бессрочной гарантией, без предоплат.</p>
+          <div class="service-card__price">40 000 ₽</div>
+          <div class="service-card__price-label">Бессрочная гарантия</div>
+
+          <!-- Promo Sticker -->
+          <div class="promo-sticker" id="promoSticker">
+            <div class="promo-sticker__front" id="promoFront">
+              <div class="promo-sticker__peel"></div>
+              <div class="promo-sticker__badge">БОНУС</div>
+              <div class="promo-sticker__main">
+                <div class="promo-sticker__headline">СДЕРИ ПЛЁНКУ</div>
+                <div class="promo-sticker__sub">Под наклейкой скрыт подарок для вас</div>
+              </div>
+              <div class="promo-sticker__arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </div>
+            </div>
+            <div class="promo-sticker__back" id="promoBack">
+              <div class="promo-sticker__reveal-badge">🎁 ПРОМОКОД</div>
+              <div class="promo-sticker__code">MEMO7</div>
+              <div class="promo-sticker__discount">СКИДКА −7% НА ПЕРВОЕ ПОСЕЩЕНИЕ</div>
+              <a href="#hero-form" class="promo-sticker__cta" id="promoCta">
+                Использовать промокод
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="services__image reveal-scale delay-2">
+          <img src="assets/img/services.png" alt="Профессиональная полировка автомобиля" loading="lazy">
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PAIN — SOLUTION SECTION
+       ============================================ -->
+  <section class="pain-solution" id="pain-solution">
+    <div class="container">
+      <div class="pain-solution__header">
+        <span class="section-label reveal" style="justify-content: center;">Почему мы</span>
+        <h2 class="section-title pain-solution__title reveal delay-1">ВАШИ СТРАХИ —<br>НАШИ <span style="color:var(--accent)">РЕШЕНИЯ</span></h2>
+        <p class="pain-solution__subtitle reveal delay-2">Мы знаем, что беспокоит владельцев дорогих автомобилей, и точно знаем, как это исправить.</p>
+      </div>
+
+      <div class="pain-solution__grid">
+        <!-- Card 1 -->
+        <div class="ps-card reveal delay-1">
+          <div class="ps-card__pain">
+            <div class="ps-card__icon">✕</div>
+            <div>
+              <div class="ps-card__pain-label">Проблема</div>
+              <p class="ps-card__text">Страх испортить ЛКП дорогого автомобиля, недоверие к мастерам и скрытые наценки.</p>
+            </div>
+          </div>
+          <div class="ps-card__solution">
+            <div class="ps-card__icon">✓</div>
+            <div>
+              <div class="ps-card__solution-label">Решение МЕМО</div>
+              <p class="ps-card__text">Полная гарантия сохранности ЛКП. Прозрачная детализация расчёта без предоплат. Команда с 15-летним опытом из дилерского центра Toyota.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="ps-card reveal delay-2">
+          <div class="ps-card__pain">
+            <div class="ps-card__icon">✕</div>
+            <div>
+              <div class="ps-card__pain-label">Проблема</div>
+              <p class="ps-card__text">Дешёвая химия, которая портит материалы салона и оставляет стойкий запах «химозы».</p>
+            </div>
+          </div>
+          <div class="ps-card__solution">
+            <div class="ps-card__icon">✓</div>
+            <div>
+              <div class="ps-card__solution-label">Решение МЕМО</div>
+              <p class="ps-card__text">Премиальная химия — после чистки салон пахнет дорогим бутиком. Обязательная антибактериальная обработка.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="ps-card reveal delay-3">
+          <div class="ps-card__pain">
+            <div class="ps-card__icon">✕</div>
+            <div>
+              <div class="ps-card__pain-label">Проблема</div>
+              <p class="ps-card__text">Влажная обивка после химчистки, риск появления плесени и неприятного запаха.</p>
+            </div>
+          </div>
+          <div class="ps-card__solution">
+            <div class="ps-card__icon">✓</div>
+            <div>
+              <div class="ps-card__solution-label">Решение МЕМО</div>
+              <p class="ps-card__text">Отдаём полностью просушенный автомобиль. Комплексная работа со снятием сидений для максимального доступа.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="ps-card reveal delay-4">
+          <div class="ps-card__pain">
+            <div class="ps-card__icon">✕</div>
+            <div>
+              <div class="ps-card__pain-label">Проблема</div>
+              <p class="ps-card__text">Отклеивающаяся плёнка и облезающий антихром через пару месяцев.</p>
+            </div>
+          </div>
+          <div class="ps-card__solution">
+            <div class="ps-card__icon">✓</div>
+            <div>
+              <div class="ps-card__solution-label">Решение МЕМО</div>
+              <p class="ps-card__text">Бессрочная гарантия на бронеплёнку. Антихром — не только плёнкой, но и через травление с покраской.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       REVIEWS SECTION
+       ============================================ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="reviews__header">
+        <div>
+          <span class="section-label reveal">Отзывы</span>
+          <h2 class="section-title reviews__title reveal delay-1">ДОВЕРИЕ,<br>ПОДТВЕРЖДЁННОЕ<br><span style="color:var(--accent)">РЕЗУЛЬТАТОМ</span></h2>
+        </div>
+        <div class="reviews__big-rating reveal delay-2">
+          <div class="reviews__big-number">5.0</div>
+          <div class="reviews__big-stars">★★★★★</div>
+          <div class="reviews__big-label">62 оценки на Яндекс</div>
+        </div>
+      </div>
+
+      <!-- Carousel -->
+      <div class="reviews__carousel" id="reviewsCarousel">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">АС</div>
+            <div>
+              <div class="review-card__name">Александр С.</div>
+              <div class="review-card__meta">Знаток города 4 уровня · Март 2026</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Мемо — это не про мойку, это про любовь к автомобилю. Здесь это понимают. Придраться не к чему: вымыли арки, салон пахнет дорогим бутиком, а не химозой, потому что используют премиальную химию.</p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">РВ</div>
+            <div>
+              <div class="review-card__name">Роман Вишняков</div>
+              <div class="review-card__meta">Знаток города 9 уровня · Апрель 2026</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Я уже не первый раз пользуюсь услугами этих ребят! После их работы приятно смотреть на свой обновлённый автомобиль. Эффект от появившегося блеска кузова просто зашкаливает.</p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">Д</div>
+            <div>
+              <div class="review-card__name">Данил</div>
+              <div class="review-card__meta">Знаток города 3 уровня · Февраль 2026</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Обслуживание и качество выполняемых работ на высшем уровне. Всегда всё вовремя, в сроки. Адекватный прайс на все услуги. Чувствуется профессионализм и максимально ответственный подход.</p>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">АВ</div>
+            <div>
+              <div class="review-card__name">Андрей Ваймер</div>
+              <div class="review-card__meta">Знаток города 5 уровня · Июнь 2025</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Сказать, что я доволен — ничего не сказать. Договорились по встрече: под меня построились и в назначенное время Павел уже ждал. Минута в минуту, пунктуальность на высоте.</p>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">ДП</div>
+            <div>
+              <div class="review-card__name">Дмитрий П.</div>
+              <div class="review-card__meta">Знаток города 3 уровня · Февраль 2026</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Единственный детейлинг, которому могу всецело доверить автомобиль и не переживать. Единственный, который могу смело рекомендовать знакомым, потому что знаю — сделают красиво.</p>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">СВ</div>
+            <div>
+              <div class="review-card__name">Сергей Вазовский</div>
+              <div class="review-card__meta">Знаток города 3 уровня · Февраль 2026</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">После приобретения нового автомобиля с конвейера обратился к ребятам — помогли советами, всё рассказали и сделали на высшем уровне. Теперь автомобиль защищён.</p>
+        </div>
+
+        <!-- Review 7 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">АЛ</div>
+            <div>
+              <div class="review-card__name">Алексей Лисненко</div>
+              <div class="review-card__meta">Знаток города 3 уровня · Октябрь 2025</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Обратился к парням, доволен как слон. Ответили на заявку максимально быстро, чего нет далеко во многих детейлингах нашего славного города. Всё рассказали, объяснили, показали.</p>
+        </div>
+
+        <!-- Review 8 -->
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">ЛС</div>
+            <div>
+              <div class="review-card__name">Лена Семенова</div>
+              <div class="review-card__meta">Знаток города 4 уровня · Июнь 2025</div>
+            </div>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+          <p class="review-card__text">Обращалась с просьбой оклеить новый автомобиль в бронеплёнку. Павел всё объяснил, рассказал как и что будет сделано! Результат превзошёл все ожидания.</p>
+        </div>
+      </div>
+
+      <!-- Carousel Nav -->
+      <div class="reviews__nav">
+        <button class="reviews__nav-btn" id="reviewsPrev" aria-label="Предыдущий отзыв">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <button class="reviews__nav-btn" id="reviewsNext" aria-label="Следующий отзыв">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       COMFORT SECTION
+       ============================================ -->
+  <section class="comfort" id="comfort">
+    <div class="container">
+      <div class="comfort__grid">
+        <div>
+          <span class="section-label reveal">Комфорт</span>
+          <h2 class="section-title comfort__title reveal delay-1">ЖДАТЬ<br>МОЖНО<br><span style="color:var(--accent)">С УДОВОЛЬСТВИЕМ</span></h2>
+          <p class="comfort__text reveal delay-2">
+            Забудьте о скучных и грязных комнатах ожидания. В МЕМО мы создали пространство, где время за ожиданием вашего автомобиля пролетает незаметно. Премиальная зона отдыха с развлечениями — потому что вы этого заслуживаете.
+          </p>
+
+          <div class="comfort__features reveal delay-3">
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="12" x2="6" y2="12"/><line x1="10" y1="12" x2="10" y2="12"/><path d="M14 12h4"/><line x1="6" y1="15" x2="6" y2="15"/><line x1="10" y1="15" x2="10" y2="15"/></svg>
+              </span>
+              <span class="comfort__feature-text">X-BOX для отдыха</span>
+            </div>
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v4"/><path d="M12 16v.01"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <span class="comfort__feature-text">Премиум-кальян</span>
+            </div>
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+              </span>
+              <span class="comfort__feature-text">Скоростной Wi-Fi</span>
+            </div>
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2.823.47-4.113 6.006-4 7 .08.703 1.725 1.722 3.656 1 1.261-.472 1.96-1.45 2.344-2.5"/><path d="M14.267 5.172c0-1.39 1.577-2.493 3.5-2.172 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5"/><path d="M8 14v.5"/><path d="M16 14v.5"/><path d="M11.25 16.25h1.5L12 17l-.75-.75z"/><path d="M4.42 11.247A13.152 13.152 0 008 10.5c1.212 0 2.5.25 4 .5s2.788.5 4 .5a13.152 13.152 0 003.58-.747"/><path d="M12 21c-4.5 0-7-2.5-7-6v-2.5c0-2 .5-3.5 2-5 1.5 1.5 3 2 5 2s3.5-.5 5-2c1.5 1.5 2 3 2 5V15c0 3.5-2.5 6-7 6z"/></svg>
+              </span>
+              <span class="comfort__feature-text">С животными можно</span>
+            </div>
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a2 2 0 012 2v8a2 2 0 01-2 2H7a2 2 0 01-2-2v-4"/></svg>
+              </span>
+              <span class="comfort__feature-text">Своя парковка</span>
+            </div>
+            <div class="comfort__feature">
+              <span class="comfort__feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+              </span>
+              <span class="comfort__feature-text">Подарочные сертификаты</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comfort__visual reveal-scale delay-2">
+          <div class="comfort__image-main">
+            <img src="assets/img/interior.png" alt="Премиальный интерьер детейлинг-студии МЕМО" loading="lazy">
+          </div>
+          <div class="comfort__badge">
+            <div class="comfort__badge-number">24/7</div>
+            <div class="comfort__badge-label">Запись онлайн</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT / MAP SECTION
+       ============================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <!-- Left: Info -->
+        <div>
+          <span class="section-label reveal" style="color: var(--gray-400)">Контакты</span>
+          <h2 class="section-title contact__title reveal delay-1">ПРИЕЗЖАЙТЕ.<br>ОЦЕНИТЕ <span style="color:var(--accent)">ЛИЧНО.</span></h2>
+
+          <div class="contact__info-list reveal delay-2">
+            <div class="contact__info-item">
+              <div class="contact__info-icon">📍</div>
+              <div>
+                <div class="contact__info-label">Адрес</div>
+                <div class="contact__info-value">г. Тольятти, Транспортная ул., 16</div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">⏰</div>
+              <div>
+                <div class="contact__info-label">Режим работы</div>
+                <div class="contact__info-value">Ежедневно, по записи</div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">💳</div>
+              <div>
+                <div class="contact__info-label">Оплата</div>
+                <div class="contact__info-value">Наличные, банковский перевод</div>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon">🚗</div>
+              <div>
+                <div class="contact__info-label">Парковка</div>
+                <div class="contact__info-value">Бесплатная парковка + велопарковка</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: CTA Form -->
+        <div class="contact__form reveal delay-2">
+          <h3 class="contact__form-title">Запишитесь сейчас</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contact-service">Услуга</label>
+              <select id="contact-service" name="service">
+                <option value="" disabled selected>Выберите услугу</option>
+                <option value="detailing-wash">Детейлинг-мойка — от 2 500 ₽</option>
+                <option value="dry-cleaning">Химчистка — 13 000 ₽</option>
+                <option value="undercarriage">Химчистка подвески — 12 000 ₽</option>
+                <option value="anti-chrome">Антихром — от 60 000 ₽</option>
+                <option value="polish">Полировка — от 30 000 ₽</option>
+                <option value="paint">Окраска — от 15 000 ₽</option>
+                <option value="ppf">Бронеплёнка — от 40 000 ₽</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-name">Имя</label>
+              <input type="text" id="contact-name" name="name" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Телефон</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Сообщение</label>
+              <textarea id="contact-message" name="message" rows="3" placeholder="Расскажите о вашем автомобиле..." style="resize: vertical;"></textarea>
+            </div>
+            <button type="submit" class="form-submit">
+              Отправить заявку
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+            </button>
+            <p class="form-privacy">Мы перезвоним в течение 5 минут в рабочее время</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="contact__map" id="map">
+      <iframe 
+        src="https://yandex.ru/map-widget/v1/?um=constructor%3A0&amp;source=constructor&amp;ll=49.348882%2C53.507836&amp;z=16&amp;pt=49.348882%2C53.507836%2Cpm2rdl"
+        frameborder="0"
+        allowfullscreen
+        title="МЕМО на карте — Тольятти, Транспортная 16"
+        loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">МЕМ<span>О</span></div>
+        <nav class="footer__nav">
+          <a href="#about">О нас</a>
+          <a href="#services">Услуги</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <div class="footer__copy">© 2025 МЕМО Детейлинг. Тольятти.</div>
+      </div>
+      <div class="footer__big-text">МЕМО</div>
     </div>
   </footer>
 
-  <!-- Script tags -->
-  <script type="module" src="main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
